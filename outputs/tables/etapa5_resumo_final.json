@@ -1,0 +1,31 @@
+{
+  "total_positivos_base": 400010,
+  "total_candidatos_avaliados": 41081,
+  "dimensoes_escore": [
+    "flag_benford_orgao",
+    "iso_sinalizado",
+    "lof_sinalizado",
+    "nlp_ruido_textual",
+    "flag_rede_multiorgao"
+  ],
+  "distribuicao_qtd_sinais": {
+    "1": 15752,
+    "2": 19195,
+    "3": 5499,
+    "4": 635
+  },
+  "distribuicao_faixas_prioridade": {
+    "Moderada (2 sinais)": 19195,
+    "Baixa (1 sinal)": 15752,
+    "Alta (3 sinais)": 5499,
+    "Crítica (4–5 sinais)": 635
+  },
+  "qtd_prioridade_critica_4_5": 635,
+  "qtd_5_sinais_maximo": 0,
+  "total_casos_analise_contextual": 50,
+  "distribuicao_taxonomia_qualitativa": {
+    "explicado por regra/contexto": 38,
+    "inconclusivo": 6,
+    "atipicidade sem explicação encontrada": 6
+  }
+}

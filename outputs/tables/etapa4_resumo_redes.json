@@ -1,0 +1,17 @@
+{
+  "n_nos_orgaos": 103,
+  "n_nos_credores_compostos": 49023,
+  "n_arestas_orgao_credor": 70140,
+  "densidade_bipartida": 0.013891,
+  "grau_medio_orgao_credores": 680.97,
+  "grau_medio_credor_orgaos": 1.431,
+  "max_orgaos_por_credor": 68,
+  "credor_maior_capilaridade": "ENERGISA ACRE DIST DE ENERGIA S A",
+  "qtd_credores_multiorgao_ge_2": 9640,
+  "pct_credores_multiorgao_ge_2": 19.66,
+  "limiar_alta_recorrencia_orgaos": 10,
+  "qtd_credores_alta_recorrencia": 292,
+  "pct_credores_alta_recorrencia": 0.6,
+  "qtd_credores_ge_20_orgaos": 105,
+  "mediana_hhi_orgaos": 0.0975
+}
