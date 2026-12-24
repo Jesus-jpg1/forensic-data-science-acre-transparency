@@ -27,6 +27,53 @@ from src.config import (
     DATA_DIR,
 )
 
+MAPA_NORMALIZACAO_ORGAOS: dict[str, str] = {
+    # 1. FUNTAC (espaço deslocado: DOACRE / ESTADODO)
+    "FUNDAÇÃO DE TECNOLOGIA DO ESTADO DOACRE - FUNTAC": "FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE - FUNTAC",
+    "FUNDAÇÃO DE TECNOLOGIA DO ESTADODO ACRE - FUNTAC": "FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE - FUNTAC",
+    # 2. FUNDESEG (hífen/espaço/ponto final)
+    "FUNDO ESTADUAL DE SEGURANÇA PÚBLICA- FUNDESEG": "FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - FUNDESEG",
+    "FUNDO ESTADUAL DE SEGURANÇA PÚBLICAFUNDESEG": "FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - FUNDESEG",
+    "FUNDO ESTADUAL DE SEGURANÇA PÚBLICAFUNDESEG.": "FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - FUNDESEG",
+    # 3. PMAC (espaço deslocado)
+    "POLÍCIA MILITAR DO ESTADO DO ACRE -PMAC": "POLÍCIA MILITAR DO ESTADO DO ACRE - PMAC",
+    "POLÍCIA MILITAR DO ESTADODO ACRE - PMAC": "POLÍCIA MILITAR DO ESTADO DO ACRE - PMAC",
+    # 4. REPRESENTAÇÃO EM BRASÍLIA (espaços múltiplos / ponto final / EMBRASÍLIA)
+    "REPRESENTAÇÃO   DO   GOVERNO  EMBRASÍLIA": "REPRESENTAÇÃO DO GOVERNO EM BRASÍLIA",
+    "REPRESENTAÇÃO DO GOVERNO EMBRASÍLIA": "REPRESENTAÇÃO DO GOVERNO EM BRASÍLIA",
+    "REPRESENTAÇÃO DO GOVERNO EMBRASÍLIA.": "REPRESENTAÇÃO DO GOVERNO EM BRASÍLIA",
+    # 5. SEPLAN (espaços múltiplos / DEPLANEJAMENTO)
+    "SECRETARIA    DE   ESTADO   DEPLANEJAMENTO - SEPLAN": "SECRETARIA DE ESTADO DE PLANEJAMENTO - SEPLAN",
+    "SECRETARIA DE ESTADO DEPLANEJAMENTO - SEPLAN": "SECRETARIA DE ESTADO DE PLANEJAMENTO - SEPLAN",
+    # 6. SEE (vírgula/espaço)
+    "SECRETARIA DE ESTADO DA EDUCAÇÃO,CULTURA E ESPORTES - SEE": "SECRETARIA DE ESTADO DA EDUCAÇÃO, CULTURA E ESPORTES - SEE",
+    "SECRETARIA DE ESTADO DA EDUCAÇÃOCULTURA E ESPORTES - SEE": "SECRETARIA DE ESTADO DA EDUCAÇÃO, CULTURA E ESPORTES - SEE",
+    # 7. SEJUSP (ponto final / ESEGURANÇA)
+    "SECRETARIA DE ESTADO DA JUSTIÇA ESEGURANÇA PÚBLICA - SEJUSP": "SECRETARIA DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA - SEJUSP",
+    "SECRETARIA DE ESTADO DA JUSTIÇA ESEGURANÇA PÚBLICA - SEJUSP.": "SECRETARIA DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA - SEJUSP",
+    # 8. SEDUR (hífen de quebra de linha)
+    "SECRETARIA DE ESTADO DE DESENVOLVI-MENTO URBANO E REGIONAL - SEDUR": "SECRETARIA DE ESTADO DE DESENVOLVIMENTO URBANO E REGIONAL - SEDUR",
+    # 9. SEET (hífen de quebra de linha / DEEMPREENDEDORISMO)
+    "SECRETARIA DE ESTADO DE EMPREENDE -DORISMO E TURISMO- SEET": "SECRETARIA DE ESTADO DE EMPREENDEDORISMO E TURISMO - SEET",
+    "SECRETARIA DE ESTADO DEEMPREENDEDORISMO E TURISMO - SEET": "SECRETARIA DE ESTADO DE EMPREENDEDORISMO E TURISMO - SEET",
+    # 10. SEINFRA (hífen de quebra de linha)
+    "SECRETARIA DE ESTADO DE INFRAESTRU-TURA E DO DESENVOL. URBANO SEINFRA": "SECRETARIA DE ESTADO DE INFRAESTRUTURA E DO DESENVOL. URBANO SEINFRA",
+    # 11. SEPLAG (hífen de quebra de linha / ponto final / DEPLANEJAMENTO)
+    "SECRETARIA DE ESTADO DE PLANEJAMEN-TO E GESTÃO - SEPLAG.": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO - SEPLAG",
+    "SECRETARIA DE ESTADO DEPLANEJAMENTO E GESTÃO - SEPLAG": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO - SEPLAG",
+    # 12. SEPA (espaço deslocado: EAGRONEGÓCIO vs PRODUÇÃOE)
+    "SECRETARIA DE ESTADO DE PRODUÇÃO EAGRONEGÓCIO - SEPA": "SECRETARIA DE ESTADO DE PRODUÇÃO E AGRONEGÓCIO - SEPA",
+    "SECRETARIA DE ESTADO DE PRODUÇÃOE AGRONEGÓCIO - SEPA": "SECRETARIA DE ESTADO DE PRODUÇÃO E AGRONEGÓCIO - SEPA",
+    # 13. CDSA (abreviação DESENV. vs DESENVOLV. e SERVIÇOSAMBIENTAIS)
+    "COMPANHIA DE DESENV. E SERVIÇOSAMBIENTAIS DO ESTADO ACRE - CDSA": "COMPANHIA DE DESENVOLV. E SERVIÇOS AMBIENTAIS DO ESTADO DO ACRE - CDSA",
+    "COMPANHIA DE DESENVOLV. E SERVIÇOSAMBIENTAIS DO ESTADO DO ACRE - CDSA": "COMPANHIA DE DESENVOLV. E SERVIÇOS AMBIENTAIS DO ESTADO DO ACRE - CDSA",
+}
+
+
+def normalizar_nome_orgao(serie: pd.Series) -> pd.Series:
+    """Padroniza grafias variantes de órgãos (quebra de hífen, espaços e pontuação residual)."""
+    return serie.astype("string").str.strip().replace(MAPA_NORMALIZACAO_ORGAOS)
+
 
 def _ler_csv_com_fallback(caminho: Path) -> pd.DataFrame:
     """Lê CSV delimitado por ';' tentando UTF-8 e usando Latin-1 como fallback."""
@@ -105,7 +152,10 @@ def converter_valor_monetario(serie: pd.Series) -> pd.Series:
     return pd.to_numeric(limpa, errors="coerce")
 
 
-def higienizar_dados(df_bruto: pd.DataFrame) -> pd.DataFrame:
+def higienizar_dados(
+    df_bruto: pd.DataFrame,
+    normalizar_orgaos: bool = True,
+) -> pd.DataFrame:
     """Aplica as conversões e regras de higienização validadas na EDA."""
     df = df_bruto.copy()
 
@@ -124,6 +174,9 @@ def higienizar_dados(df_bruto: pd.DataFrame) -> pd.DataFrame:
     for col in ["orgao", "nome_credor", "classe_credor", "elemento_despesa_descricao"]:
         if col in df.columns:
             df[col] = df[col].astype("string").str.strip()
+
+    if normalizar_orgaos and "orgao" in df.columns:
+        df["orgao"] = normalizar_nome_orgao(df["orgao"])
 
     if "cnpj_cpf" in df.columns:
         # Remove espaços e eventual pontuação SEM preencher zeros à esquerda (regra LGPD)
@@ -157,12 +210,14 @@ def auditar_base(df: pd.DataFrame) -> dict:
         int(k): int(v)
         for k, v in df["cnpj_cpf"].dropna().str.len().value_counts().items()
     }
+    chaves_unicas = int(df.groupby(COLUNAS_CHAVE_UNICA).ngroups)
 
     return {
         "total_registros": int(len(df)),
         "total_colunas": int(df.shape[1]),
         "duplicadas_exatas": int(df.duplicated().sum()),
-        "chaves_unicas_empenho": int(df.groupby(COLUNAS_CHAVE_UNICA).ngroups),
+        "chaves_unicas_empenho": chaves_unicas,
+        "chave_empenho_100_unica": bool(chaves_unicas == len(df)),
         "orgaos_unicos": int(df["orgao"].nunique()),
         "credores_unicos_nome": int(df["nome_credor"].nunique()),
         "credores_unicos_composto": int(criar_chave_credor(df).nunique()),

@@ -1,0 +1,16 @@
+{
+  "n": 400010,
+  "chi2": 1837.5842556558048,
+  "p_valor": 0.0,
+  "mad": 0.004312484957933204,
+  "classificacao_mad_nigrini": "Conformidade estreita (<= 0.006)",
+  "digitos_sinalizados": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

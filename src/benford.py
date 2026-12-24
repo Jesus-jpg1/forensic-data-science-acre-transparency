@@ -19,6 +19,17 @@ DIGITOS = np.arange(1, 10)
 PROB_BENFORD_D1 = np.log10(1.0 + 1.0 / DIGITOS)
 
 
+def classificar_mad_nigrini(mad: float) -> str:
+    """Classificação de referência de Nigrini (2012) para MAD do 1º dígito (D1)."""
+    if mad <= 0.006:
+        return "Conformidade estreita (<= 0.006)"
+    if mad <= 0.012:
+        return "Conformidade aceitável (0.006 - 0.012)"
+    if mad <= 0.015:
+        return "Conformidade marginalmente aceitável (0.012 - 0.015)"
+    return "Não conformidade (> 0.015)"
+
+
 def extrair_primeiro_digito(valores: pd.Series) -> pd.Series:
     """Extrai o 1º dígito significativo (1..9) de valores estritamente positivos."""
     positivos = valores[valores.notna() & (valores > 0)].astype(float)
@@ -75,9 +86,43 @@ def testar_benford_d1(
         "chi2": float(chi2_stat),
         "p_valor": float(p_valor),
         "mad": mad,
+        "classificacao_mad_nigrini": classificar_mad_nigrini(mad),
         "digitos_sinalizados": tabela.loc[tabela["sinalizado_z"], "digito"].tolist(),
     }
     return tabela, resumo
+
+
+def testar_benford_por_ano(
+    df_positivos: pd.DataFrame,
+    coluna_valor: str = "valor_pago",
+    z_critico: float = BENFORD_Z_CRITICO,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Aplica o teste de Benford (D1) separadamente para cada ano em ordem crescente."""
+    resumos = []
+    tabelas_digitos = []
+
+    for ano, grupo in df_positivos.groupby("ano", sort=True):
+        tabela, resumo = testar_benford_d1(grupo[coluna_valor], z_critico=z_critico)
+        tabela_ano = tabela.copy()
+        tabela_ano.insert(0, "ano", int(ano))
+        tabelas_digitos.append(tabela_ano)
+
+        resumos.append(
+            {
+                "ano": int(ano),
+                "n": resumo["n"],
+                "chi2": resumo["chi2"],
+                "p_valor": resumo["p_valor"],
+                "mad": resumo["mad"],
+                "classificacao_mad": resumo["classificacao_mad_nigrini"],
+                "qtd_digitos_sinalizados": len(resumo["digitos_sinalizados"]),
+                "digitos_sinalizados": ",".join(map(str, resumo["digitos_sinalizados"])),
+            }
+        )
+
+    df_resumo_anual = pd.DataFrame(resumos).sort_values("ano").reset_index(drop=True)
+    df_digitos_anual = pd.concat(tabelas_digitos, ignore_index=True)
+    return df_resumo_anual, df_digitos_anual
 
 
 def testar_benford_por_orgao(
@@ -99,6 +144,7 @@ def testar_benford_por_orgao(
                 "chi2": resumo["chi2"],
                 "p_valor": resumo["p_valor"],
                 "mad": resumo["mad"],
+                "classificacao_mad": resumo["classificacao_mad_nigrini"],
                 "qtd_digitos_sinalizados": len(resumo["digitos_sinalizados"]),
                 "digitos_sinalizados": ",".join(map(str, resumo["digitos_sinalizados"])),
             }

@@ -29,7 +29,7 @@
 
 ### 3.1. Estrutura e Volumetria Validada (2020–2025)
 - **Origem:** Arquivos CSV quadrimestrais em `data/{ano}/*.csv` (separador `;`, `encoding='utf-8'` com fallback `latin1`, `on_bad_lines='skip'`).
-- **Dimensão:** **429.986 transações** válidas (99,98% de aproveitamento), **18 colunas**, **119 órgãos**, **49.934 credores únicos** (por nome), **R$ 53,67 bilhões** em `valor_pago` (R$ 54,68 bi empenhado; R$ 53,95 bi liquidado).
+- **Dimensão:** **429.986 transações** válidas (99,98% de aproveitamento), **18 colunas**, **104 órgãos consolidados** (119 grafias brutas na origem antes da padronização ortográfica), **49.934 credores únicos** (por nome), **R$ 53,67 bilhões** em `valor_pago` (R$ 54,68 bi empenhado; R$ 53,95 bi liquidado).
 - **18 Colunas:**
   - *Chave/Tempo:* `ano`, `data_empenho`, `numero_empenho`
   - *Envolvidos:* `orgao`, `nome_credor`, `cnpj_cpf`, `classe_credor`
@@ -43,10 +43,11 @@
 3. **CPFs Mascarados (LGPD):** `cnpj_cpf` contém **212.347 CPFs com 6 dígitos** e **217.639 CNPJs com 14 dígitos**. **NUNCA preencher CPFs com zeros à esquerda.** Para evitar colisões ao agrupar credores, usar sempre a chave composta `['nome_credor', 'cnpj_cpf']`.
 4. **Zeros, Nulos e Negativos:** Há `0` valores negativos e `0` registros com `valor_pago > valor_empenho`. Existem `5` nulos e `29.971` zerados em `valor_pago` (`24.193` com empenho zerado e `5.778` empenhados e não pagos). Para Benford, escala logarítmica e modelos de valor, filtrar estritamente **`valor_pago > 0` (400.010 registros)**.
 5. **Assimetria Extrema:** Nos registros positivos, a mediana é **R$ 2.250,00** e a média é **R$ 134.161,56** (cauda longa). Exige transformação `log10` e modelos não paramétricos.
+6. **Padronização Ortográfica de Órgãos:** 13 grupos de variações puramente tipográficas de exportação (quebra de linha por hífen, espaços deslocados/múltiplos e pontuação residual — `FUNTAC`, `FUNDESEG`, `PMAC`, `Representação em Brasília`, `SEPLAN`, `SEE`, `SEJUSP`, `SEDUR`, `SEET`, `SEINFRA`, `SEPLAG`, `SEPA` e `CDSA`) são unificados via dicionário determinístico auditável em `src/ingestion.py` (`MAPA_NORMALIZACAO_ORGAOS`), reduzindo de **119 grafias brutas** para **104 órgãos consolidados** e mantendo **100% de unicidade** da chave composta `(ano, orgao, numero_empenho)` (429.986 chaves únicas).
 
 ### 3.3. Pipeline KDD Planejado (Python 3.10+)
 - **Stack:** `pandas`, `numpy`, `scipy.stats`, `statsmodels`, `scikit-learn`, `networkx`, `pyvis`, `matplotlib`, `seaborn`.
-- **Etapa 1 — Triagem Estatística (Benford):** Extração do 1º dígito significativo (`D1`), teste Qui-Quadrado (global e por órgão com `n >= 100`) e `Z-Score` por dígito (limiar crítico `|Z| > 2.57` para 99% de confiança).
+- **Etapa 1 — Triagem Estatística (Benford):** Extração do 1º dígito significativo (`D1`) em três recortes complementares — **global (2020–2025)**, **anual (2020 a 2025)** e **por órgão consolidado (`n >= 100`)** — combinando teste Qui-Quadrado, `Z-Score` por dígito (limiar crítico `|Z| > 2.57` para 99% de confiança) e **MAD** (classificação de Nigrini, 2012).
 - **Etapa 2 — Aprendizado Não Supervisionado:**
   - *Isolation Forest (ISO):* Sobre atributos quantitativos (valor, frequência e razão de concentração), `contamination=0.01`, `random_state=42`.
   - *Local Outlier Factor (LOF):* Executado por órgão, `n_neighbors=20`, variáveis padronizadas, sinalização para `LOF > 1.5`.
