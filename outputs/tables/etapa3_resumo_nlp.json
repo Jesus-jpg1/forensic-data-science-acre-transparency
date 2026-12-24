@@ -1,0 +1,19 @@
+{
+  "total_positivos_base": 400010,
+  "total_candidatos_etapa2": 41081,
+  "eps": 0.45,
+  "min_samples": 10,
+  "metric": "cosine",
+  "tfidf_vocabulario": 3000,
+  "qtd_clusters_densos": 118,
+  "qtd_agrupados_em_clusters": 34177,
+  "pct_agrupados_em_clusters": 83.19,
+  "qtd_ruido_textual_total": 6904,
+  "pct_ruido_textual_total": 16.81,
+  "total_consenso_iso_lof": 420,
+  "qtd_consenso_em_cluster_denso": 370,
+  "pct_consenso_em_cluster_denso": 88.1,
+  "qtd_tripla_iso_lof_ruido": 50,
+  "pct_tripla_sobre_consenso": 11.9,
+  "pct_tripla_sobre_base_positiva": 0.0125
+}

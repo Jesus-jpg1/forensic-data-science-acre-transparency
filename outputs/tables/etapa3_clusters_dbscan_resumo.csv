@@ -1,0 +1,120 @@
+﻿dbscan_cluster,qtd_registros,qtd_consenso_iso_lof,soma_valor_pago,mediana_valor_pago,elemento_predominante,principais_termos_tfidf,pct_dos_candidatos
+0,16721,367,20240169834.44,12149.92,Vencimentos e Vantagens Fixas - Pessoal Civil,"folha, servidores, folha servidores, contrato, mês, fem",40.7
+-1,6904,50,1514418565.06,1574.45,Diarias - Civil,[RUÍDO TEXTUAL — DESCRIÇÃO ISOLADA],16.81
+21,3689,0,3790997.85,829.12,Diarias - Civil,"realizar, diaria, periodos, pedido diaria, diárias, pedido",8.98
+26,3023,0,971365.87,282.0,Auxilio Financeiro a Estudantes,"bolsa assistência, inicial, estudantil, assistência estudantil, bolsa, assistência",7.36
+52,1729,0,2242195.52,1240.0,Outros Auxilios Financeiros a Pessoas Fisicas,"tratamento fora, fora, ptfd, fora domicilio, domicilio, domicilio proc",4.21
+28,1289,0,5592834.75,3688.31,Sentencas Judiciais,"bloq, proc, baixa, efetuado conta, pag proc, bloq judic",3.14
+23,778,0,153598.0,168.0,Auxilio Financeiro a Estudantes,"mediotec, pronatec mediotec, cept, pronatec, pgto, pgto assistência",1.89
+65,532,0,482644.77,968.62,Diarias - Civil,"posto fiscal, posto, fiscal, fiscal tucandeira, prestar, tucandeira",1.3
+84,486,0,751983.52,450.0,Outros Auxilios Financeiros a Pessoas Fisicas,"moradia, bolsa moradia, programa bolsa, transitória, moradia transitória, programa",1.18
+69,460,0,1511986.22,3360.0,Outros Auxilios Financeiros a Pessoas Fisicas,"bolsista, mensal, meses, mensal período, tarde, manhã",1.12
+37,408,0,664489.49,807.26,Diarias - Civil,"às, min, idaf, pcd idaf, pcd, às min",0.99
+34,405,0,402477.2,861.97,Contratacao por Tempo Determinado,"see, extra folha, extra, juridico, folha parecer, parecer juridico",0.99
+20,318,0,3200527.82,2204.7,Sentencas Judiciais,"judicial custeio, sob autos, demanda judicial, autos, judicial, sob",0.77
+56,302,0,219577.26,606.0,Outros Servicos de Terceiros - Pessoa Fisica,"utilização mão, utilização, cozinha complexo, obra reeducandos, complexo penitenciário, reeducandos",0.74
+74,240,0,193876.81,854.55,Diarias - Civil,"desl, diarias desl, desl branco, mun, branco, meia diarias",0.58
+13,192,0,15695997.01,7022.535,Obrigacoes Tributarias e Contributivas,"funtac, despacho funtac, fr, ipem, fapac, convenio",0.47
+35,157,0,182175.78,230.9,Diarias - Militar,"ter, sido, ter sido, sr, desig, sido desig",0.38
+51,153,0,98665.91,346.35,Diarias - Civil,"cobertura, agenda oficial, oficial governador, governador, agenda, oficial",0.37
+92,148,0,2376530.0,14500.0,Contribuicoes,"autonomia, autonomia financeira, financeira escolas, programa autonomia, repasse programa, lei in",0.36
+32,140,0,34883.99,197.55,Indenizacoes e Restituicoes,"ressarcimento, duplicidade, placa, ressarcimento taxa, paga, duplicidade placa",0.34
+14,117,0,152393842.84,953102.29,Indenizacoes e Restituicoes,"contribuições, vlr despesas, despesas contribuições, previdenciárias, cfe, contribuições previdenciárias",0.28
+55,98,0,55233.92,125.37,Diarias - Civil,"dia, saída, saída dia, policia, retorno, dia retorno",0.24
+50,93,0,1650043.76,2105.0,Material de Consumo,"ieptec, preços pregão, preços, registro preços, ata, registro",0.23
+85,91,0,122789.04000000001,1183.88,Diarias - Civil,"exerce, exerce função, concessão see, função, viagem, irá",0.22
+19,89,0,12615604.33,8575.84,N/A,"ipva dias, repasse ipva, ipva, dias, repasse, xapurí",0.22
+5,87,0,12673348.07,13237.96,Outros Servicos de Terceiros - Pessoa Juridica,"emp, instituto conf, conf, conf contrato, instituto, deste instituto",0.21
+6,86,0,265270106.09,593591.04,N/A,"repasse icms, icms dias, icms, dias, repasse, xapurí",0.21
+1,79,3,593959.88,6152.53,Indenizacoes e Restituicoes Trabalhistas,"termo exoneração, exoneração, termo, portaria, cargo, assessor",0.19
+27,79,0,363785.91000000003,15.39,Material de Consumo,"veículos, sejusp, frota sejusp, veículos utilitários, utilitários veículos, frota",0.19
+33,74,0,399526.1,840.085,Indenizacoes e Restituicoes,"restituição, ipva, favor, taxa, icms, ltda",0.18
+15,74,0,19864977.44,11818.365,Outros Servicos de Terceiros - Pessoa Juridica,"abastecimento, operacionalização, implantação operacionalização, operacionalização sistema, implantação, informatizado",0.18
+12,70,0,199518697.69,2469327.6,Outros Servicos de Terceiros - Pessoa Juridica,"sesacre, pedido termo, gestão, firmado sesacre, saúde, termo",0.17
+90,65,0,79650.0,1000.0,Material de Consumo,"normal decreto, fundos normal, proveniente concessão, dezembro atender, decreto dezembro, normal",0.16
+89,64,0,85200.0,1200.0,Outros Auxilios Financeiros a Pessoas Fisicas,"programa, programa brasil, res fnde, programa alfabetiza, fnde decreto, eja programa",0.16
+24,62,0,94281.79,1995.0,Despesas de Exercicios Anteriores,"vdp lei, estadual regulamentado, pessoal vdp, regulamentado decreto, regulamentado, vdp",0.15
+11,58,0,64370369.76,857951.4750000001,Subvencoes Sociais,"sesacre, mútua, colaboração, fixado, forma, juliana",0.14
+72,57,0,465860.1,4547.75,Contratacao por Tempo Determinado,"unidade básica, técnica iapen, servidores unidade, iapen sesacre, básica, sesacre mês",0.14
+67,54,0,70264.20999999999,127.515,Outros Servicos de Terceiros - Pessoa Juridica,"responsabilidade, responsabilidade técnica, técnica art, anotação responsabilidade, anotação, art",0.13
+10,46,0,148548327.42,2981241.83,Subvencoes Sociais,"sesacre, anssau, termo, hospital regional, firmado sesacre, pedido termo",0.11
+66,46,0,6392042.98,2342.625,Material de Consumo,"gêneros, gêneros alimentícios, alimentícios, aquisição gêneros, alunos, rede estadual",0.11
+112,44,0,169868.6,2774.275,Diarias - Civil,"rbr, siga, port, promotor, diárias, participar",0.11
+97,44,0,589880.0,15000.0,Contribuicoes,"repasse recursos, base, see abril, proveniente repasse, in, públicas",0.11
+73,44,0,6958.51,143.12,Diarias - Civil,"razão deslocamento, concessão diária, às, razão, adolescente, município",0.11
+40,43,0,8232684.52,17395.35,Locacao de Mao de Obra,"serviços terceirizados, terceirizados, vigência, pregão presencial, prestação serviços, presencial",0.1
+41,43,0,166263.54,2235.35,Outros Beneficios Assistenciais,"funeral, falecimento, razão, favor, auxilio, lc",0.1
+77,43,0,594656.47,505.96,Obrigacoes Tributarias e Contributivas,"diário, diário oficial, união, oficial, nacional, públicas",0.1
+87,38,0,10752.32,189.76,Outros Servicos de Terceiros - Pessoa Fisica,"órgão, conselheiro, coletiva, estadual educação, conselho estadual, gratificação",0.09
+79,36,0,21464.15,527.63,Diarias - Civil,"às diárias, proposto, às, função, diárias, realizar",0.09
+62,36,0,767432.32,3133.0950000000003,Sentencas Judiciais,"autos, rpv, decisão, cpf, ação, nome",0.09
+22,36,0,61616.86,2209.97,Despesas de Exercicios Anteriores,"vdp, referencia, relacionados, anexos, adm, see",0.09
+60,34,0,6336.54,143.12,Diarias - Civil,"escolta, branco período, presos, diária, rio branco, rio",0.08
+9,33,0,14888630.44,46138.84,Locacao de Mao de Obra,"sefaz, fins sefaz, sefaz daf, daf, fins, requisição fins",0.08
+4,33,0,13499227.030000001,250000.0,Contribuicoes,"direitos, direitos humanos, humanos, social, assistência social, firmado",0.08
+61,31,0,29055.23,829.12,Diarias - Civil,"veiculo, tecnica, motorista, conduzir, concessão diárias, concessão",0.08
+44,30,0,43334.04,1417.0,Outros Servicos de Terceiros - Pessoa Fisica,"consumidor, conselho estadual, defesa, conselho, programa trabalho, reunião",0.07
+16,30,0,173601408.89,5775692.41,Sentencas Judiciais,"tribunal, especial, governo, justiça, conta, competência",0.07
+29,29,0,165008.80000000002,2574.22,Despesas de Exercicios Anteriores,"rescisão, contratual, termo, anexo, trabalho, silva",0.07
+101,29,0,63124.83,2635.5,Outros Servicos de Terceiros - Pessoa Fisica,"aprovados concurso, aprovados, matrícula, concurso, concedida, policiais",0.07
+83,25,0,613676.62,20700.0,Outros Servicos de Terceiros - Pessoa Juridica,"estadual ensino, escolar, alunos, condutor, ensino, vigência",0.06
+2,24,0,87112256.97,3143997.845,Outros Servicos de Terceiros - Pessoa Juridica,"publico, empresa especializada, especializada prestação, especializada, ações, contratação empresa",0.06
+80,23,0,114670.25,3973.65,Obrigacoes Patronais,"simplificado, celebrado, dpe, ministério, foi, justiça",0.06
+111,22,0,21515.03,891.375,Diarias - Civil,"objet, diárias favor, vlr diárias, per município, per, vlr",0.05
+76,21,0,78957.34,3744.54,Outros Servicos de Terceiros - Pessoa Fisica,"ise, aprovados concurso, aprovados, dois meses, devidamente, agentes",0.05
+113,20,0,14128.4,706.42,Outros Servicos de Terceiros - Pessoa Fisica,"ageac, reunião, realizada, memorando, dia, pagto",0.05
+100,20,0,36350.0,2000.0,Outros Servicos de Terceiros - Pessoa Juridica,"fundos, concessão, despesas, atender, servidor, servidora",0.05
+53,20,0,1965.2,22.49,Despesas de Exercicios Anteriores,"este, veiculos, seguro, departamento, placa, emp",0.05
+47,19,0,610372.4,3380.0,Material de Consumo,"ieptec, ieptec dom, dom moacyr, moacyr, dom, pregão eletronico",0.05
+49,19,0,60008.4,1827.0,Outros Servicos de Terceiros - Pessoa Juridica,"iluminação, seict, montagem, sonorização, eventos, locação",0.05
+81,19,0,14163.89,322.87,Diarias - Militar,"nivel, superior, nivel superior, cumprir, sgt, sena madureira",0.05
+46,18,0,16835.7,902.635,Diarias - Civil,"terrestre, via, data, programa trabalho, trabalho, deslocamento",0.04
+8,18,0,1753330.62,109160.495,Outros Servicos de Terceiros - Pessoa Juridica,"termo adesão, cfe, adesão, prestação serviços, per, prestação",0.04
+99,18,0,431178.5,6250.0,Despesas de Exercicios Anteriores,"candidatos, cnh, social, aulas, decreto, lei",0.04
+94,18,0,16684.2,1076.4,Diarias - Militar,"corpo, guarda, escolta, demais, realizar transporte, serão",0.04
+59,18,0,39801.39,1934.95,Contratacao por Tempo Determinado,"iapen, sesacre, iapen sesacre, simplificado, firmado, convênio",0.04
+54,18,0,15295.34,918.73,"Premiacoes Culturais, Artisticas, Cientificas, Desportivas e Outras","nota, sefaz daf, daf, decreto, decreto favor, cnpj",0.04
+30,18,0,4587.54,48.08,Despesas de Exercicios Anteriores,"rb, trecho, indenização, sena madureira, madureira, sena",0.04
+115,17,0,25058.0,1300.0,Outros Servicos de Terceiros - Pessoa Fisica,"tribunal, verbas, estaduais, sefaz daf, daf, despacho sefaz",0.04
+17,16,0,5580.41,500.0,Obrigacoes Tributarias e Contributivas,"obrigações, valores, periodo, período, barbosa, áudio vídeo",0.04
+110,16,0,49218.06,1724.87,Outros Servicos de Terceiros - Pessoa Juridica,"parcelamento, constantes, débitos, instituto, governo, acordo",0.04
+36,16,0,1257721.6199999999,938.425,Indenizacoes e Restituicoes,"devolução, convênio, recursos, seasdhm, brasil, exercício",0.04
+43,16,0,7849803.2299999995,653595.64,Locacao de Mao de Obra,"auxiliar, serviços, agente, apoio técnico, terceirizados apoio, serviços terceirizados",0.04
+39,15,0,116455.12999999999,388.09,N/A,"valores, cfe, sistema, vlr, competência, repasse",0.04
+7,15,0,389374.11,3060.0,Outros Servicos de Terceiros - Pessoa Juridica,"ageac, empresa, serviços, prestação, prestação serviços, contratação empresa",0.04
+82,15,0,10474.17,550.0,Diarias - Militar,"per município, vlr diárias, diárias favor, objet, proser, comando",0.04
+114,14,0,15513.97,854.55,Diarias - Civil,"vlr diárias, diárias favor, objet, municípios, per, senador",0.03
+68,14,0,109684.98999999999,7202.72,Material de Consumo,"gráfico, material gráfico, chamamento público, chamamento, material, público",0.03
+75,14,0,2043090.0,102930.0,Outros Servicos de Terceiros - Pessoa Juridica,"saúde, caráter, sus, assist, baixo, alto",0.03
+64,14,0,5054.39,160.905,Diarias - Civil,"complementação, complementação diária, diária, concessão, diárias, concessão diárias",0.03
+95,14,0,2717.75,115.18,Obrigacoes Tributarias e Contributivas,"rrt, responsabilidade técnica, responsabilidade, técnica, registro, memorando",0.03
+109,14,0,15200.24,904.5,Diarias - Militar,"operação, durante, prorrogação, afim, policiamento, abril",0.03
+86,13,0,530051.45,33146.2,Outros Servicos de Terceiros - Pessoa Juridica,"patrimonial armada, armada, patrimonial, base, lote, atender unidades",0.03
+58,13,0,237004.1,1980.08,Outros Servicos de Terceiros - Pessoa Juridica,"limpeza conservação, conservação, serviços limpeza, limpeza, centro, elet serviços",0.03
+57,13,0,3527064.95,2607.84,Material de Consumo,"aquisição gêneros, gêneros alimentícios, alimentícios, gêneros, contrato pregão, hemoacre",0.03
+48,13,0,13556.84,523.45,Obrigacoes Tributarias e Contributivas,"nota, fiscal, multa, juros, vigilancia, retenção",0.03
+31,12,0,24184953.5,2317446.805,Outros Servicos de Terceiros - Pessoa Juridica,"cfe, art, taxa, administração, vlr, acreprevidencia",0.03
+104,12,0,7899.1,181.0,Outros Servicos de Terceiros - Pessoa Juridica,"ambiental, licenciamento ambiental, licenciamento, taxa, dispensa, taxa licenciamento",0.03
+78,11,0,23740.0,1600.0,Outros Auxilios Financeiros a Pessoas Fisicas,"horas aulas, aulas, curso formação, formação, horas, agentes",0.03
+88,11,0,2859.0,209.0,Outros Servicos de Terceiros - Pessoa Juridica,"digital, banacre, serviços, aquisição, ageac, agricultura",0.03
+117,11,0,13170.0,1155.0,Outros Servicos de Terceiros - Pessoa Juridica,"equipamento, defensoria pública, semana, monitoramento, sete, cobertura",0.03
+91,11,0,19319.77,1800.0,Outros Beneficios Assistenciais,"tendo vista, vista, tendo, falecimento, funeral, refere",0.03
+42,11,0,69600.0,6600.0,Auxilio Financeiro a Pesquisadores,"bolsas, pesquisa, social, edital, seus, relativo parcela",0.03
+71,11,0,177497.63,6783.89,Outros Servicos de Terceiros - Pessoa Juridica,"imóvel, funcionamento, bairro, sefaz daf, adjunta, daf",0.03
+63,11,0,3656163.08,20821.39,Obras e Instalacoes,"execução serviços, empresa engenharia, engenharia, tem objeto, execução, tem",0.03
+96,11,0,9573.22,787.18,Material de Consumo,"centros, profissional tecnológica, tecnológica, chamamento público, educação profissional, chamamento",0.03
+108,11,0,200948.74,17932.77,Subvencoes Sociais,"repasse recursos, dom, fundação, dcaac, financeiro, profissionais",0.03
+103,10,0,141826.80000000002,4603.735000000001,Servicos de Tecnologia da Informacao e Comunicacao - Pessoa Juridica,"fixo, prorrogação, controle, aditivo contrato, pregão presencial, contrato pregão",0.02
+45,10,0,23005.56,69.39,Material de Consumo,"rpi, fonte recurso, fonte, recurso, ordem, compra",0.02
+3,10,0,13093162.0,1506576.0,Contribuicoes,"seict, feira, cujo, cujo objeto, realização, colaboração",0.02
+93,10,0,1058.68,94.95,Diarias - Civil,"ás, min, concessão diária, município sena, deslocamento município, diária",0.02
+102,10,0,411712.06,8931.85,Material de Consumo,"emergencial, ieptec dom, dom moacyr, moacyr, dom, objeto aquisição",0.02
+70,10,0,18797.62,995.92,Outros Servicos de Terceiros - Pessoa Juridica,"hora, preventiva corretiva, mão obra, mão, preventiva, corretiva",0.02
+107,10,0,1071052.16,10000.0,Auxilios,"emenda, termo fomento, parlamentar, emenda parlamentar, fomento, tem",0.02
+105,9,0,1294166.36,129923.52,Outros Servicos de Terceiros - Pessoa Juridica,"patrimonial armada, serviços vigilância, armada, patrimonial, vigilância, sefaz",0.02
+18,9,0,34144797.12,4372130.0,Outros Servicos de Terceiros - Pessoa Juridica,"sesacre, serviços continuados, continuados, sesacre serviços, rede estadual, contrato sesacre",0.02
+98,7,0,252454.03999999998,29063.54,Outros Servicos de Terceiros - Pessoa Juridica,"emp prestação, conf contrato, manutenção predial, predial, emp, prestação",0.02
+116,7,0,35026.799999999996,1155.0,Outros Servicos de Terceiros - Pessoa Juridica,"defensoria pública, defensoria, pública, sob, quinze, atender necessidades",0.02
+38,6,0,22563.23,2243.745,Indenizacoes e Restituicoes,"valores, ressarcimento, missão, lote, pedro, favor",0.01
+106,6,0,4005.0,520.0,Material de Consumo,"sehurb, registro, cujo objeto, cujo, registro preços, preços",0.01
+25,5,0,7793593.6,1419900.0,Despesas de Exercicios Anteriores,"disp licitação, contrato disp, disp, saúde, saúde sesacre, licitação",0.01

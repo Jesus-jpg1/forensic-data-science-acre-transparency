@@ -1,0 +1,4 @@
+﻿eps,min_samples,qtd_clusters_densos,qtd_ruido_textual,pct_ruido_textual,qtd_iso_lof_em_ruido,pct_iso_lof_em_ruido,configuracao_principal
+0.35,10,255,13151,32.01,78,18.57,False
+0.45,10,118,6904,16.81,50,11.9,True
+0.5,10,54,4367,10.63,30,7.14,False
