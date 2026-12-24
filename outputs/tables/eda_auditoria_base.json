@@ -1,0 +1,29 @@
+{
+  "total_registros": 429986,
+  "total_colunas": 18,
+  "duplicadas_exatas": 0,
+  "chaves_unicas_empenho": 429986,
+  "chave_empenho_100_unica": true,
+  "orgaos_unicos": 104,
+  "credores_unicos_nome": 49934,
+  "credores_unicos_composto": 50317,
+  "datas_invalidas": 0,
+  "data_min": "2020-01-17",
+  "data_max": "2025-12-31",
+  "valor_pago_nulos": 5,
+  "valor_pago_zerados": 29971,
+  "valor_pago_negativos": 0,
+  "valor_pago_positivos": 400010,
+  "soma_valor_pago": 53665966318.36,
+  "mediana_valor_pago_positivo": 2250.0,
+  "media_valor_pago_positivo": 134161.56175685607,
+  "tamanhos_cnpj_cpf": {
+    "14": 217639,
+    "6": 212347
+  },
+  "gini_credores_positivos": 0.992088,
+  "top_1pct_credores_n": 491,
+  "top_1pct_credores_pct_valor": 93.71,
+  "linhas_fisicas_csv": 430067,
+  "linhas_descartadas_csv": 81
+}
