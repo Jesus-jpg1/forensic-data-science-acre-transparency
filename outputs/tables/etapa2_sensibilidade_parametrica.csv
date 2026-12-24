@@ -1,0 +1,7 @@
+﻿iso_contamination,lof_n_neighbors,lof_threshold,qtd_iso,qtd_lof,qtd_ambos_iso_lof,pct_iso_confirmado_lof,jaccard,configuracao_principal
+0.005,20,1.5,1998,37528,194,9.71,0.0049,False
+0.005,20,2.0,1998,25006,114,5.71,0.0042,False
+0.01,20,1.5,3973,37528,420,10.57,0.0102,True
+0.01,20,2.0,3973,25006,280,7.05,0.0098,False
+0.02,20,1.5,7984,37528,808,10.12,0.0181,False
+0.02,20,2.0,7984,25006,542,6.79,0.0167,False
