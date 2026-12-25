@@ -1,0 +1,21 @@
+{
+  "universo_contratacoes_pj": 135180,
+  "soma_universo_pj": 22694234514.59,
+  "tetos_dispensa_utilizados": {
+    "2020": 17600.0,
+    "2021": 50000.0,
+    "2022": 54020.41,
+    "2023": 57208.33,
+    "2024": 59906.02,
+    "2025": 62725.59
+  },
+  "qtd_ocorrencias_fragmentacao_mensal_ge5": 4019,
+  "credores_unicos_frag_mensal": 604,
+  "qtd_grupos_abaixo_teto_anual": 928,
+  "qtd_grupos_abaixo_teto_sem_citacao_licitacao": 190,
+  "soma_grupos_abaixo_teto_sem_citacao_licitacao": 27915296.93,
+  "caso_4health_qtd_pagamentos": 200,
+  "caso_4health_soma_total": 38084179.29,
+  "caso_4health_meses_com_ge5_empenhos": 19,
+  "caso_4health_crescimento_2021_2025_vezes": 16.73
+}
