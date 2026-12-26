@@ -1,0 +1,533 @@
+%%==============================================================
+%% Adaptação Autossuficiente do Modelo de TCC - BSI / UFAC
+%% Modificado para compilar sem arquivos externos (.sty, .eps)
+%% Imagem configurada: brasaoufac.png
+%%==============================================================
+
+\documentclass[
+	12pt,
+	openright,
+	oneside,
+	a4paper,
+	sumario=tradicional,
+	english,
+	brazilian,
+]{abntex2}              
+
+% --------------------------------------------------------------------------------------
+% Pacotes fundamentais
+% --------------------------------------------------------------------------------------
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs}
+\usepackage{csquotes}
+\usepackage{tocloft}
+\usepackage{mathptmx}
+\renewcommand{\ABNTEXchapterfont}{\rmfamily\bfseries}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{tikz}
+\usepackage{caption}
+\usepackage{newfloat}
+
+% --------------------------------------------------------------------------------------
+% EMULAÇÃO DOS COMANDOS EXCLUSIVOS DO PACOTE abntex2-UFAC.sty
+% --------------------------------------------------------------------------------------
+\makeatletter
+\newcommand{\@campus}{}
+\newcommand{\campus}[1]{\renewcommand{\@campus}{#1}}
+\newcommand{\imprimircampus}{\@campus}
+
+\newcommand{\@curso}{}
+\newcommand{\curso}[1]{\renewcommand{\@curso}{#1}}
+\newcommand{\imprimircurso}{\@curso}
+
+\newcommand{\@membrobancaA}{}
+\newcommand{\@instbancaA}{UFAC}
+\newcommand{\membrobancaA}[2][UFAC]{\renewcommand{\@instbancaA}{#1}\renewcommand{\@membrobancaA}{#2}}
+
+\newcommand{\@membrobancaB}{}
+\newcommand{\@instbancaB}{UFAC}
+\newcommand{\membrobancaB}[2][UFAC]{\renewcommand{\@instbancaB}{#1}\renewcommand{\@membrobancaB}{#2}}
+
+\newcommand{\@databanca}{\today}
+\newcommand{\databanca}[1]{\renewcommand{\@databanca}{#1}}
+
+% Redefinição da Capa padrão UFAC com brasaoufac.png
+\renewcommand{\imprimircapa}{%
+  \begin{capa}%
+    \center
+    \includegraphics[width=2.5cm]{brasaoufac.png}\par
+    \vspace{0.5cm}
+    {\ABNTEXchapterfont\large\MakeUppercase{\imprimirinstituicao}}\par
+    {\ABNTEXchapterfont\normalsize\MakeUppercase{\imprimircampus}}\par
+    {\ABNTEXchapterfont\normalsize\MakeUppercase{\imprimircurso}}\par
+    \vspace{2cm}
+    {\ABNTEXchapterfont\large\MakeUppercase{\imprimirautor}}
+    \vspace*{\fill}
+    \begin{center}
+      \ABNTEXchapterfont\bfseries\Large\MakeUppercase{\imprimirtitulo}
+    \end{center}
+    \vspace*{\fill}
+    {\large\imprimirlocal}\par
+    {\large\imprimirdata}
+    \vspace*{1cm}
+  \end{capa}%
+}
+
+% Redefinição da Folha de Aprovação padrão UFAC
+\newcommand{\imprimirfolhadeaprovacao}{%
+  \begin{folhadeaprovacao}
+    \begin{center}
+      {\ABNTEXchapterfont\large\MakeUppercase{\imprimirinstituicao}}\par
+      {\ABNTEXchapterfont\normalsize\MakeUppercase{\imprimircampus}}\par
+      {\ABNTEXchapterfont\normalsize\MakeUppercase{\imprimircurso}}\par
+      \vspace*{1.5cm}
+      {\ABNTEXchapterfont\large\MakeUppercase{\imprimirautor}}
+      \vspace*{\fill}\vspace*{\fill}
+      \begin{center}
+        \ABNTEXchapterfont\bfseries\Large\MakeUppercase{\imprimirtitulo}
+      \end{center}
+      \vspace*{\fill}
+      \hspace{.45\textwidth}
+      \begin{minipage}{.5\textwidth}
+        \imprimirpreambulo
+      \end{minipage}%
+      \vspace*{\fill}
+    \end{center}
+    \noindent Aprovado em: \@databanca.
+    \assinatura{\textbf{\imprimirorientador} \\ Orientador(a) (UFAC)} 
+    \assinatura{\textbf{\@membrobancaA} \\ Examinador(a) (\@instbancaA)}
+    \assinatura{\textbf{\@membrobancaB} \\ Examinador(a) (\@instbancaB)}
+    \begin{center}
+      \vspace*{0.5cm}
+      {\large\imprimirlocal}\par
+      {\large\imprimirdata}
+      \vspace*{1cm}
+    \end{center}
+  \end{folhadeaprovacao}
+}
+\makeatother
+
+% --------------------------------------------------------------------------------------
+% BIBLATEX PARA ABNT 2023 (NBR 10520:2023)
+% --------------------------------------------------------------------------------------
+\usepackage[
+    style=abnt,
+    maxcitenames=3,
+    mincitenames=1,
+    uniquelist=false,
+    uniquename=false,
+    backref=true,
+    language=brazilian,
+    backend=biber
+]{biblatex}
+
+\DeclareDelimFormat{multinamedelim}{;\space}
+\DeclareDelimFormat{finalnamedelim}{\space e\space}
+\DeclareDelimFormat[parencite]{multinamedelim}{;\space}
+\DeclareDelimFormat[parencite]{finalnamedelim}{\space e\space}
+
+\addbibresource{referencias.bib}
+
+\let\citeonline\textcite
+\let\cite\parencite
+           
+% -------------------------------------------------------------
+% CONFIGURAÇÃO DE CÓDIGO FONTE
+% -------------------------------------------------------------
+\definecolor{vscode_light_back}{RGB}{219,219,219}
+\definecolor{vscode_light_text}{RGB}{0,0,0}
+\definecolor{vscode_light_keyword}{RGB}{0,0,255}
+\definecolor{vscode_light_func}{RGB}{121,94,38}
+\definecolor{vscode_light_string}{RGB}{163,21,21}
+\definecolor{vscode_light_comment}{RGB}{0,128,0}
+\definecolor{vscode_light_number}{RGB}{9,134,88}
+\definecolor{vscode_light_builtin}{RGB}{38,139,210}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+
+\lstdefinestyle{codigo}{
+    backgroundcolor=\color{vscode_light_back},   
+    commentstyle=\color{vscode_light_comment}\itshape,
+    keywordstyle=\color{vscode_light_keyword}\bfseries,
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{vscode_light_string},
+    basicstyle=\ttfamily\footnotesize\color{vscode_light_text},
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=t,
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=7pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=4,                       
+    language=Python,
+    frame=single,
+    rulecolor=\color{black!50},
+    morekeywords=[2]{self, cls, @classmethod, @property, print, range, len},
+    keywordstyle=[2]\color{vscode_light_builtin},
+    literate={á}{{\'a}}1 {ã}{{\~a}}1 {é}{{\'e}}1 {ó}{{\'o}}1 {ç}{{\c{c}}}1 {ú}{{\'u}}1 {í}{{\'i}}1 {ê}{{\^e}}1
+}
+\lstset{style=codigo}
+
+% -------------------------------------------------------------
+% DADOS DO TRABALHO
+% -------------------------------------------------------------
+\titulo{Ciência de Dados Aplicada na Detecção de Anomalias em Portais de Transparências: Um Estudo de Caso do Governo do Estado do Acre}
+\autor{Guilherme de Jesus Carvalho}
+\local{Rio Branco}
+\data{2026}
+\orientador{Profa. Dra. Laura Costa Sarkis}
+\instituicao{Universidade Federal do Acre}
+
+\campus{Centro de Ciências Exatas e Tecnológicas}
+\curso{Curso de Bacharelado em Sistemas de Informação}
+\membrobancaA{Membro(a) da Banca A}
+\membrobancaB[UFAM]{Membro(a) da Banca B}
+\databanca{\today}
+
+\preambulo{Trabalho de Conclusão de Curso apresentado como exigência parcial para obtenção do grau de bacharel em Sistemas de Informação da Universidade Federal do Acre.}
+
+\makeatletter
+\hypersetup{
+	pdftitle={\@title},
+	pdfauthor={\@author},
+	pdfsubject={\imprimirpreambulo},
+	pdfcreator={LaTeX with abnTeX2},
+	colorlinks=false,
+	linkcolor=black,
+	citecolor=black,
+	filecolor=magenta,
+	urlcolor=blue,
+	bookmarksdepth=4
+}
+\makeatother
+
+% -------------------------------------------------------------
+% Customização da Lista de quadros
+% -------------------------------------------------------------
+\DeclareCaptionType{quadro}[Quadro][Lista de quadros]
+\counterwithin{quadro}{chapter}
+\renewcommand{\thequadro}{\arabic{quadro}}
+
+\makeatletter
+\renewcommand{\fnum@quadro}{Quadro~\thequadro}
+\renewcommand{\l@quadro}[2]{%
+  \ifnum \c@tocdepth >\z@
+    \vskip 0.5em
+    {\leftskip \cfttableindent
+     \rightskip \@tocrmarg
+     \parfillskip -\rightskip
+     \parindent \cfttableindent
+     \@afterindenttrue
+     \interlinepenalty\@M
+     \leavevmode
+     \@tempdima 6.5em 
+     \advance\leftskip \@tempdima
+     \null\nobreak\hskip -\leftskip
+     {\def\numberline##1{Quadro~##1\space\textendash\space}#1}\nobreak
+     \cftdotfill{\cftdotsep}
+     \nobreak#2\par}%
+  \fi}
+\makeatother
+
+\begin{document}
+\frenchspacing
+
+% =============================================================
+% ELEMENTOS PRÉ-TEXTUAIS
+% =============================================================
+\pretextual
+\imprimircapa
+\imprimirfolhaderosto
+\imprimirfolhadeaprovacao
+
+\begin{dedicatoria}
+   \vspace*{\fill}
+   \centering
+   \noindent
+   \textit{Dedicatória(s): Elemento opcional, texto em que o autor presta homenagem ou dedica seu trabalho \cite{NBR14724:2011}.}
+   \vspace*{\fill}
+\end{dedicatoria}
+
+\begin{agradecimentos}
+Elemento opcional, texto colocado após a dedicatória em que o autor faz agradecimentos dirigidos àqueles que contribuíram de maneira relevante à elaboração do trabalho \cite{NBR14724:2011}. 
+\end{agradecimentos}
+
+\begin{epigrafe}
+    \vspace*{\fill}
+	\begin{flushright}
+		\textit{``Word? nunca mais.''\\
+		(Qualquer usuário de \LaTeX)}
+	\end{flushright}
+\end{epigrafe}
+
+\begin{resumo}
+ \noindent
+Segundo \cite{NBR6028:2003}, o resumo é elemento obrigatório, constituído de uma sequência de frases concisas e objetivas e não de uma simples enumeração de tópicos, não ultrapassando 500 palavras. 
+ \vspace{\onelineskip}
+
+ \noindent
+ \textbf{Palavras-chaves}: Ciência de Dados. Detecção de Anomalias. Transparência Pública.
+\end{resumo}
+
+\begin{resumo}[Abstract]
+ \begin{otherlanguage*}{english}
+   \noindent
+   According to \cite{NBR6028:2003}, the summary is a mandatory element, consisting of a sequence of concise and objective sentences and not a simple enumeration of topics, not exceeding 500 words.
+   \vspace{\onelineskip}
+
+   \noindent
+   \textbf{Key-words}: Data Science. Anomaly Detection. Public Transparency.
+ \end{otherlanguage*}
+\end{resumo}
+
+\pdfbookmark[0]{\listfigurename}{lof}
+\listoffigures*
+\cleardoublepage
+
+\pdfbookmark[0]{\listtablename}{lot}
+\listoftables*
+\cleardoublepage
+
+\pdfbookmark[0]{Lista de quadros}{loq}
+\listofquadros*
+\cleardoublepage
+
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+
+% =============================================================
+% ELEMENTOS TEXTUAIS
+% =============================================================
+\textual
+
+\chapter{INTRODUÇÃO}\label{cap:introducao}
+
+A transparência na administração pública brasileira consolidou-se como um pilar fundamental do Estado Democrático de Direito a partir da promulgação de marcos normativos estruturantes, com destaque para a Lei de Responsabilidade Fiscal --- Lei Complementar n\textsuperscript{o} 101/2000 \cite{brasil2000} --- e a Lei de Acesso à Informação --- Lei n\textsuperscript{o} 12.527/2011 \cite{brasil2011}. Essas legislações instituíram o paradigma da transparência ativa, determinando que os entes federativos disponibilizem, em meios eletrônicos de livre acesso, registros detalhados acerca da execução orçamentária e financeira. Contudo, a mera publicação bruta de tabelas extensas em portais governamentais não garante, por si só, a inteligibilidade fiscal necessária para o exercício pleno do controle social ou para o suporte à tomada de decisão estratégica na gestão pública \cite{cavalcanti, pereira2025}.
+
+Nesse contexto, a Ciência de Dados e o processo de Descoberta de Conhecimento em Bases de Dados (\textit{Knowledge Discovery in Databases} -- KDD) emergem como abordagens metodológicas indispensáveis para converter grandes volumes de registros desestruturados em informação analítica relevante \cite{goldschmidt2005}. Enquanto as práticas convencionais de auditoria e fiscalização frequentemente dependem de cortes amostrais restritos --- sujeitos a vieses de seleção e pontos cegos ---, a aplicação de algoritmos computacionais viabiliza o processamento populacional integral dos arquivos disponibilizados \cite{pereira2025}. Uma vez que os dados abertos de execução orçamentária não dispõem de rotulação prévia (\textit{unlabelled data}) que distinga lançamentos regulares de ocorrências atípicas, a utilização direta de modelos supervisionados mostra-se inviável, demandando o emprego rigoroso de estatística descritiva e de algoritmos de Aprendizado de Máquina Não Supervisionado \cite{nunes2021}.
+
+O presente Trabalho de Conclusão de Curso (TCC) investiga a aplicação de um pipeline computacional integrado sobre os microdados abertos de despesas públicas do Poder Executivo do Estado do Acre, extraídos do Portal da Transparência estadual para o recorte temporal de 2020 a 2025. O conjunto de dados consolidado abrange 429.986 registros carregados --- correspondentes a 99,98\% das 430.067 linhas físicas presentes nos arquivos quadrimestrais originais ---, totalizando R\$ 53,67 bilhões em valores pagos distribuídos entre 104 órgãos consolidados após padronização ortográfica (119 grafias brutas na fonte original, sendo 103 órgãos com pagamentos positivos no período). Sob uma postura epistemológica estritamente analítica e não investigativa, ressalta-se que as técnicas empregadas não constituem instrumento de acusação jurídica nem produzem provas de fraude ou conduta indevida; ao contrário, operam como mecanismos de triagem automatizada que geram sinalizações, evidenciam atipicidades estatísticas e apontam candidatos a anomalia para posterior avaliação contextual por analistas e órgãos de controle.
+
+\section{PROBLEMA DA PESQUISA}\label{sec:problema}
+
+Embora o arcabouço legal brasileiro tenha superado o paradigma histórico do sigilo administrativo, a disponibilização irrestrita de centenas de milhares de registros tabulares sem camadas analíticas de agregação origina o fenômeno denominado na literatura como ``opacidade por excesso'' (\textit{information overload}) \cite{cavalcanti, nunes2021}. Nos portais de transparência estaduais, o cidadão, o pesquisador e a imprensa especializada deparam-se com planilhas massivas desprovidas de filtros preditivos ou sinalizadores de risco, o que torna a inspeção manual operacionalmente inviável diante da escala e da heterogeneidade das transações financeiras \cite{pereira2025}.
+
+A construção de soluções computacionais abertas para mitigar esse gargalo no ecossistema de dados públicos do Estado do Acre esbarra em três desafios metodológicos centrais. O primeiro refere-se à ausência de rotulagem prévia (\textit{ground truth}) nos microdados publicados, o que impede o treinamento de classificadores supervisionados tradicionais e exige o emprego de técnicas não supervisionadas multivariadas de detecção de \textit{outliers}, complementadas por testes estatísticos de linha de base \cite{nunes2021, liu2008, breunig2000}. O segundo desafio decorre da complexidade normativa inerente à administração pública: regras orçamentárias legítimas --- como folhas de pagamento, diárias operacionais e auxílios tabelados por decreto --- produzem desvios em testes puramente numéricos e na distribuição dos dígitos iniciais, gerando elevados índices de falsos positivos quando avaliados isoladamente, sem a mineração semântica do campo textual \texttt{historico} por Processamento de Linguagem Natural (NLP) e posterior leitura qualitativa contextual \cite{cavalcanti, nigrini2012, ester1996}. Por fim, o terceiro desafio reside na lacuna científica regional, haja vista que a produção acadêmica nacional sobre mineração de dados em transparência pública concentra-se majoritariamente na esfera federal ou em estados das regiões Sul e Sudeste, carecendo de estudos empíricos aplicados às especificidades orçamentárias do Acre e da Amazônia Sul-Ocidental \cite{cavalcanti, nunes2021}.
+
+Diante dessa problematização, formula-se a seguinte pergunta de pesquisa que orienta o desenvolvimento deste estudo:
+
+\begin{quote}
+\textit{Em que medida a aplicação de um pipeline de Ciência de Dados baseado em Aprendizado Não Supervisionado (Isolation Forest, Local Outlier Factor e DBSCAN), combinado ao Processamento de Linguagem Natural, à análise de redes complexas, à fragmentação temporal de despesas e à triagem estatística pela Lei de Benford, permite sinalizar e caracterizar padrões atípicos nos arquivos de despesas do Portal da Transparência do Estado do Acre (2020--2025), sem dados previamente rotulados?}
+\end{quote}
+
+\section{OBJETIVOS}\label{sec:objetivos}
+
+Para responder à questão de pesquisa enunciada e estruturar o desenvolvimento experimental sobre a base orçamentária do Estado do Acre, estabelecem-se o objetivo geral e os objetivos específicos detalhados a seguir.
+
+\subsection{Objetivo Geral}\label{sec:objetivo_geral}
+
+Desenvolver e avaliar uma metodologia baseada em técnicas de Ciência de Dados e Aprendizado de Máquina para detectar padrões anômalos nas despesas públicas registradas no Portal da Transparência e relacionadas ao Estado do Acre.
+
+\subsection{Objetivos Específicos}\label{sec:objetivos_especificos}
+
+Para o cumprimento do objetivo geral proposto, definem-se os seguintes objetivos específicos:
+
+\begin{enumerate}
+    \item Coletar, integrar e organizar os microdados abertos de despesas públicas do Estado do Acre referentes ao período de 2020 a 2025, consolidando o subconjunto populacional estruturado para a pesquisa;
+    \item Caracterizar estatisticamente a base de dados por meio de Análise Exploratória de Dados (EDA), avaliando a distribuição, a concentração financeira e a evolução temporal dos gastos segundo órgãos e categorias;
+    \item Mapear indicadores e construir atributos sintéticos capazes de expressar comportamentos de atipicidade, considerando montantes, frequência, recorrência e concentração por favorecido;
+    \item Aplicar métodos de Aprendizado de Máquina Não Supervisionado e testes estatísticos descritivos para identificar sinalizações e candidatos a anomalia nas transações analisadas;
+    \item Comparar a concordância e a sensibilidade paramétrica entre as diferentes técnicas de detecção empregadas, avaliando a convergência dos resultados;
+    \item Investigar a distribuição socioadministrativa das sinalizações obtidas segundo órgãos, favorecidos e categorias de despesa, reconhecendo padrões recorrentes na execução orçamentária;
+    \item Construir um escore integrado de prioridade contextual para ordenar os candidatos a anomalia e subsidiar a seleção de registros que demandem verificação aprofundada;
+    \item Avaliar a aplicabilidade prática e metodológica do pipeline desenvolvido como instrumento complementar de transparência pública e suporte ao controle social.
+\end{enumerate}
+
+\section{JUSTIFICATIVA}\label{sec:justificativa}
+
+Sob a perspectiva social e prática, esta pesquisa justifica-se pela necessidade de democratizar o acesso efetivo às informações fiscais no Estado do Acre, superando a barreira da opacidade por excesso \cite{cavalcanti, pereira2025}. Ao transformar centenas de milhares de lançamentos contábeis brutos em indicadores compreensíveis de atipicidade, a abordagem proposta fortalece os mecanismos de controle social previstos na Lei de Acesso à Informação \cite{brasil2011}, oferecendo à sociedade civil, aos pesquisadores e aos gestores públicos uma ferramenta aberta de triagem analítica capaz de orientar o escrutínio sobre a alocação dos R\$ 53,67 bilhões executados no período analisado.
+
+No âmbito científico e acadêmico, o trabalho contribui para preencher uma lacuna relevante na literatura de Sistemas de Informação e Ciência de Dados Aplicada ao setor público brasileiro. Enquanto estudos consolidados exploram bases federais --- como o Cartão de Pagamento do Governo Federal \cite{cavalcanti, nunes2021} --- ou recortes estaduais do Centro-Sul \cite{pereira2025}, esta investigação avalia o comportamento integrado de múltiplas técnicas analíticas sobre a realidade administrativa de uma unidade federativa da Amazônia Sul-Ocidental, ampliando a validade externa dessas metodologias em cenários subnacionais com dinâmicas econômicas próprias.
+
+Do ponto de vista técnico e tecnológico, a relevância do estudo assenta-se na cobertura populacional integral da base --- processando 99,98\% dos registros disponíveis sem descarte amostral --- aliada à mitigação de falsos positivos normativos por meio da integração entre mineração de texto (NLP) e algoritmos multivariados \cite{nunes2021, liu2008}. Ademais, a viabilidade integral do projeto é assegurada tanto pela disponibilidade pública dos microdados no Portal da Transparência do Estado do Acre quanto pela adoção exclusiva de tecnologias de código aberto (\textit{open-source}) no ecossistema Python --- especificamente as bibliotecas \texttt{pandas}, \texttt{scikit-learn}, \texttt{scipy} e \texttt{networkx} ---, garantindo custo nulo de licenciamento e reprodutibilidade científica dos experimentos \cite{pereira2025}.
+
+\section{METODOLOGIA RESUMIDA}\label{sec:metodologia_resumo}
+
+Quanto à sua natureza, esta pesquisa caracteriza-se como aplicada, adotando uma abordagem quantitativa e computacional com objetivos exploratórios e descritivos, estruturada sob o delineamento de um estudo de caso sobre o Poder Executivo do Estado do Acre \cite{goldschmidt2005}. A condução experimental segue as etapas do ciclo KDD --- seleção, pré-processamento, transformação, mineração de dados e interpretação --- implementadas integralmente em linguagem Python sobre os 429.986 registros válidos extraídos dos arquivos quadrimestrais de 2020 a 2025.
+
+Na etapa de mineração e modelagem analítica, o pipeline articula seis frentes complementares para a geração e contextualização de sinalizações em dados não rotulados: (i) triagem estatística de linha de base por meio da Lei de Newcomb-Benford, Qui-Quadrado, $Z$-Score e Desvio Médio Absoluto (MAD) nos recortes global, anual e por órgão \cite{nigrini2012, cavalcanti}; (ii) detecção multivariada de atipicidades globais via \textit{Isolation Forest} (ISO) \cite{liu2008}; (iii) identificação de desvios locais de densidade por órgão utilizando o algoritmo \textit{Local Outlier Factor} (LOF) \cite{breunig2000}; (iv) vetorização textual por TF-IDF combinada ao agrupamento baseado em densidade com DBSCAN sobre o campo \texttt{historico}, separando rotinas normativas de descrições isoladas \cite{ester1996}; (v) modelagem de Redes Complexas por meio de grafos bipartidos entre órgãos e favorecidos para análise de recorrência multiórgão e concentração estrutural \cite{nunes2021}; e (vi) análise complementar de fragmentação temporal e potencial fracionamento de despesas em contratações de pessoas jurídicas frente aos tetos legais de dispensa \cite{brasil2021}, culminando na consolidação de um escore integrado de prioridade \cite{aggarwal_sathe2017} e em estudos de caso contextuais.
+
+\section{ORGANIZAÇÃO DO TRABALHO}\label{sec:organizacao}
+
+Além deste capítulo introdutório, a estrutura da presente monografia está organizada em mais quatro capítulos sequenciais:
+
+\begin{itemize}
+    \item \textbf{Capítulo 2 -- Fundamentação Teórica e Trabalhos Relacionados:} apresenta o arcabouço legal da transparência pública no Brasil, os fundamentos do processo KDD, a formulação matemática da Lei de Newcomb-Benford, os algoritmos de Aprendizado Não Supervisionado (ISO, LOF e DBSCAN), as técnicas de NLP e Teoria dos Grafos, encerrando com o mapeamento comparativo do estado da arte;
+    \item \textbf{Capítulo 3 -- Procedimentos Metodológicos:} detalha a caracterização da pesquisa, a arquitetura de ingestão e higienização dos microdados do Portal da Transparência do Acre, o dicionário de atributos, a engenharia de variáveis, a parametrização dos modelos em Python e a formulação do escore integrado de prioridade;
+    \item \textbf{Capítulo 4 -- Resultados e Discussão:} expõe os achados da Análise Exploratória de Dados (EDA) sobre os R\$ 53,67 bilhões executados entre 2020 e 2025, seguidos pelos resultados empíricos da triagem estatística de linha de base, dos modelos não supervisionados (ISO e LOF), da mineração textual (TF-IDF + DBSCAN), das redes complexas, da análise de fragmentação temporal e dos estudos de caso qualitativos à luz do contexto administrativo acreano;
+    \item \textbf{Capítulo 5 -- Considerações Finais:} sintetiza as principais contribuições científicas e práticas da pesquisa, discute as limitações inerentes à qualidade dos dados abertos estaduais e delineia perspectivas para trabalhos futuros.
+\end{itemize}
+% -------------------------------------------------------------
+% REFERENCIAL TEORICO
+% -------------------------------------------------------------
+\chapter{Referencial Teórico}\label{sec:RefTeorico}
+Embasamento teórico da monografia \cite{rev2019}.
+
+\section{Conceitos Fundamentais}
+Exemplo de referências~\cite{tese2019, confinter2019, confnac2019, site2019}. Ver Quadro~\ref{qua:mineracao}.
+
+\begin{quadro}[htb]
+\centering
+\caption{Etapas do processo de mineração de dados.}
+\label{qua:mineracao}
+\begin{tabular}{|c|c|l|}
+\hline
+\textbf{\#} & \textbf{Etapa} & \textbf{Descrição} \\
+\hline
+1 & Seleção & Escolha dos dados relevantes \\ 
+\hline
+2 & Pré-processamento & Limpeza e tratamento dos dados \\ 
+\hline
+3 & Transformação & Preparação para a etapa de mineração \\ 
+\hline
+4 & Mineração & Aplicação de algoritmos de mineração \\ 
+\hline
+5 & Interpretação & Discussão e interpretação dos resultados dos algoritmos \\ 
+\hline
+\end{tabular}
+\fonte{Adaptado de \citeonline{tese2019}.}
+\end{quadro}
+
+\section{Tecnologias Utilizadas}
+
+\begin{algorithm}
+\caption{Algoritmo de Classificação}
+\begin{algorithmic}
+\State Carregar dados
+\State Treinar modelo
+\State Avaliar resultados
+\end{algorithmic}
+\end{algorithm}
+
+\begin{figure}[h]
+\centering
+\caption{Código da Classe Forma.}
+\label{fig:codigo}
+\begin{lstlisting}
+class Forma:
+    """Classe base para formas geométricas."""
+    def __init__(self, nome):
+        self.nome = nome
+class Circulo(Forma):
+    def __init__(self, raio):
+        super().__init__("Círculo")
+        self.raio = raio
+\end{lstlisting}
+\fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\section{Trabalhos Relacionados}\label{sec:TrabRel}
+Comparar os trabalhos existentes na literatura.
+
+% -------------------------------------------------------------
+% METODOLOGIA
+% -------------------------------------------------------------
+\chapter{Materiais e Métodos}\label{sec:metodos}
+Descrição minuciosa dos procedimentos metodológicos e declaração de uso de Inteligência Artificial Generativa conforme a Portaria CNPq nº 2664/2026.
+
+\section{Tipo, Abordagem e Procedimentos de Pesquisa}
+\begin{itemize}
+    \item Tipo de pesquisa: exploratória, descritiva e experimental.
+    \item Abordagem: Quantitativa e qualitativa.
+    \item Procedimentos metodológicos: estudo de caso, experimento computacional e pesquisa bibliográfica.
+\end{itemize}
+
+\section{Materiais e Ferramentas}
+\begin{enumerate}
+    \item Bases de dados
+    \item Linguagens de programação
+    \item Bibliotecas
+    \item Ferramentas utilizadas
+\end{enumerate}
+
+\section{Procedimento Experimental}
+Detalhar as etapas do experimento.
+
+% -------------------------------------------------------------
+% RESULTADOS
+% -------------------------------------------------------------
+\chapter{Resultados e Discussões}\label{sec:resultados}
+
+\section{Resultados Experimentais}
+Ver Tabela~\ref{tab:exetab}.
+
+\begin{table}[!htb]
+\begin{center}
+\caption{Distribuição IMC em Adultos.}
+\label{tab:exetab}
+\begin{tabular}{c|c}
+\hline
+\textbf{Classificação} & \textbf{IMC}\\
+\hline
+Baixo Peso & < 18,5 \\
+Peso Adequado & > 18,5 e < 25 \\
+Sobrepeso & > 25 e < 30 \\
+Obesidade & > 30 \\
+\hline
+\end{tabular}
+\fonte{Elaborado pelo autor (2026).}
+\end{center}
+\end{table}
+
+\section{Discussão dos Resultados}
+Comparação com a literatura.
+
+% -------------------------------------------------------------
+% CONCLUSAO
+% -------------------------------------------------------------
+\chapter{Conclusões}
+
+\section{Contribuições}
+Principais contribuições geradas pelo trabalho.
+
+\section{Limitações}
+Limitações encontradas durante a execução.
+
+\section{Trabalhos Futuros}
+Sugestões de trabalhos futuros.
+
+% =============================================================
+% POS-TEXTUAIS
+% =============================================================
+\postextual
+
+\printbibliography[title={REFERÊNCIAS}]
+
+\begin{apendicesenv}
+\partapendices
+\chapter{Questionário Utilizado}
+\chapter{Dicionário de Dados}
+\end{apendicesenv}
+
+\begin{anexosenv}
+\partanexos
+\chapter{Primeiro Anexo}
+\chapter{Segundo Anexo}
+\end{anexosenv}
+
+\end{document}

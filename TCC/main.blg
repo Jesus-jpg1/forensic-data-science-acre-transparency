@@ -1,0 +1,23 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'main.blg'
+[265] biber-MSWIN64:342> INFO - === 
+[323] Biber.pm:421> INFO - Reading 'main.bcf'
+[511] Biber.pm:1002> INFO - Found 19 citekeys in bib section 0
+[532] Biber.pm:4487> INFO - Processing section 0
+[545] Biber.pm:4678> INFO - Looking for bibtex file 'referencias.bib' for section 0
+[637] bibtex.pm:1713> INFO - LaTeX decoding ...
+[723] bibtex.pm:1519> INFO - Found BibTeX data source 'referencias.bib'
+[1034] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1035] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1035] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-BR'
+[1035] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-BR'
+[1064] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[1074] bbl.pm:779> INFO - Output to main.bbl
+[1074] Biber.pm:132> WARN - I didn't find a database entry for 'NBR14724:2011' (section 0)
+[1074] Biber.pm:132> WARN - I didn't find a database entry for 'NBR6028:2003' (section 0)
+[1074] Biber.pm:132> WARN - I didn't find a database entry for 'rev2019' (section 0)
+[1074] Biber.pm:132> WARN - I didn't find a database entry for 'tese2019' (section 0)
+[1074] Biber.pm:132> WARN - I didn't find a database entry for 'confinter2019' (section 0)
+[1075] Biber.pm:132> WARN - I didn't find a database entry for 'confnac2019' (section 0)
+[1075] Biber.pm:132> WARN - I didn't find a database entry for 'site2019' (section 0)
+[1075] Biber.pm:134> INFO - WARNINGS: 7

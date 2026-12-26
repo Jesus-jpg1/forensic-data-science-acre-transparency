@@ -1,0 +1,458 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{aggarwal_sathe2017}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=86d11a07b1bfeac58dc68f7a419b3039}{%
+           family={Aggarwal},
+           familyi={A\bibinitperiod},
+           given={Charu\bibnamedelima C.},
+           giveni={C\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=e703428e2138f7279350448f52af3b5e}{%
+           family={Sathe},
+           familyi={S\bibinitperiod},
+           given={Saket},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{fullhash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{fullhashraw}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{bibnamehash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{authorbibnamehash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{authornamehash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{authorfullhash}{1b9a8dc3936ed773a84a0516f59f3159}
+      \strng{authorfullhashraw}{1b9a8dc3936ed773a84a0516f59f3159}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Outlier Ensembles}
+      \field{title}{An Introduction to Outlier Ensembles}
+      \field{year}{2017}
+      \field{pages}{1\bibrangedash 34}
+      \range{pages}{34}
+      \verb{doi}
+      \verb 10.1007/978-3-319-54765-7_1
+      \endverb
+    \endentry
+    \entry{brasil2000}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=aa43becf0d21463be7540bf3b40bf243}{%
+           family={{Brasil}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{bibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorbibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authornamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal}
+      \field{title}{Lei Complementar nº 101, de 4 de maio de 2000}
+      \field{year}{2000}
+      \verb{urlraw}
+      \verb https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
+      \endverb
+      \verb{url}
+      \verb https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
+      \endverb
+    \endentry
+    \entry{brasil2011}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=aa43becf0d21463be7540bf3b40bf243}{%
+           family={{Brasil}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{bibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorbibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authornamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Regula o acesso a informações previsto na Constituição Federal}
+      \field{title}{Lei nº 12.527, de 18 de novembro de 2011}
+      \field{year}{2011}
+      \verb{urlraw}
+      \verb https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+      \endverb
+      \verb{url}
+      \verb https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+      \endverb
+    \endentry
+    \entry{brasil2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=aa43becf0d21463be7540bf3b40bf243}{%
+           family={{Brasil}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{bibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorbibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authornamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhashraw}{aa43becf0d21463be7540bf3b40bf243}
+      \field{extraname}{3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Lei de Licitações e Contratos Administrativos}
+      \field{title}{Lei nº 14.133, de 1º de abril de 2021}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+      \endverb
+      \verb{url}
+      \verb https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+      \endverb
+    \endentry
+    \entry{breunig2000}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=346772f472393316fd22dd8a300d2e7d}{%
+           family={Breunig},
+           familyi={B\bibinitperiod},
+           given={Markus\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=9559fe65ed2c0877cf14a66fe1f8e9b3}{%
+           family={Kriegel},
+           familyi={K\bibinitperiod},
+           given={Hans-Peter},
+           giveni={H\bibinithyphendelim P\bibinitperiod}}}%
+        {{hash=3538ec05ca1325677835daf67c1c45bf}{%
+           family={Ng},
+           familyi={N\bibinitperiod},
+           given={Raymond\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=e155d1575870b682f3029b1ee02ff893}{%
+           family={Sander},
+           familyi={S\bibinitperiod},
+           given={Joerg},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{56fa51bc92224aa16f16bb78cd5d01f1}
+      \strng{fullhash}{fc5f650b57c89cc3b247c677edd5419e}
+      \strng{fullhashraw}{fc5f650b57c89cc3b247c677edd5419e}
+      \strng{bibnamehash}{56fa51bc92224aa16f16bb78cd5d01f1}
+      \strng{authorbibnamehash}{56fa51bc92224aa16f16bb78cd5d01f1}
+      \strng{authornamehash}{56fa51bc92224aa16f16bb78cd5d01f1}
+      \strng{authorfullhash}{fc5f650b57c89cc3b247c677edd5419e}
+      \strng{authorfullhashraw}{fc5f650b57c89cc3b247c677edd5419e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM SIGMOD Record}
+      \field{number}{2}
+      \field{title}{LOF: Identifying Density-Based Local Outliers}
+      \field{volume}{29}
+      \field{year}{2000}
+      \field{pages}{93\bibrangedash 104}
+      \range{pages}{12}
+    \endentry
+    \entry{cavalcanti}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa9ce49bdcfece9109f156ce0bb6bb8f}{%
+           family={Cavalcanti},
+           familyi={C\bibinitperiod},
+           given={Gustavo\bibnamedelimb Henrique\bibnamedelimb de\bibnamedelima Vasconcellos},
+           giveni={G\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Controladoria-Geral da União (CGU)}%
+      }
+      \list{location}{1}{%
+        {Brasília}%
+      }
+      \strng{namehash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{fullhash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{fullhashraw}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{bibnamehash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{authorbibnamehash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{authornamehash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{authorfullhash}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \strng{authorfullhashraw}{fa9ce49bdcfece9109f156ce0bb6bb8f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{sheet}
+      \field{title}{Aplicação da Lei de Newcomb-Benford na Identificação de Irregularidades: o exemplo dos gastos com cartões de pagamento do governo federal -- CPGF}
+      \field{type}{phdthesis}
+      \field{year}{2014}
+    \endentry
+    \entry{ester1996}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=2c062e64ed26aacc08a62155e7944f04}{%
+           family={Ester},
+           familyi={E\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9559fe65ed2c0877cf14a66fe1f8e9b3}{%
+           family={Kriegel},
+           familyi={K\bibinitperiod},
+           given={Hans-Peter},
+           giveni={H\bibinithyphendelim P\bibinitperiod}}}%
+        {{hash=802157026f850823b2027c2100cb359a}{%
+           family={Sander},
+           familyi={S\bibinitperiod},
+           given={Jörg},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2dda16c0a5d50fc830d0d4a3787937fa}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Xiaowei},
+           giveni={X\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AAAI Press}%
+      }
+      \strng{namehash}{9158a41d23cb4e154e78366d59c05728}
+      \strng{fullhash}{3270dfaa31e8210b3bd04b1bcf4a29a3}
+      \strng{fullhashraw}{3270dfaa31e8210b3bd04b1bcf4a29a3}
+      \strng{bibnamehash}{9158a41d23cb4e154e78366d59c05728}
+      \strng{authorbibnamehash}{9158a41d23cb4e154e78366d59c05728}
+      \strng{authornamehash}{9158a41d23cb4e154e78366d59c05728}
+      \strng{authorfullhash}{3270dfaa31e8210b3bd04b1bcf4a29a3}
+      \strng{authorfullhashraw}{3270dfaa31e8210b3bd04b1bcf4a29a3}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the Second International Conference on Knowledge Discovery and Data Mining}
+      \field{title}{A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise}
+      \field{year}{1996}
+    \endentry
+    \entry{goldschmidt2005}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=fc403c4988196975b823aae1d5e89cb1}{%
+           family={Goldschmidt},
+           familyi={G\bibinitperiod},
+           given={Ronaldo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=d0bfef9d84f8452d4125ddbfd16a0291}{%
+           family={Passos},
+           familyi={P\bibinitperiod},
+           given={Emmanuel},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Rio de Janeiro}%
+      }
+      \list{publisher}{1}{%
+        {Campus}%
+      }
+      \strng{namehash}{87729d7f90bc92967a31120415427ec1}
+      \strng{fullhash}{87729d7f90bc92967a31120415427ec1}
+      \strng{fullhashraw}{87729d7f90bc92967a31120415427ec1}
+      \strng{bibnamehash}{87729d7f90bc92967a31120415427ec1}
+      \strng{authorbibnamehash}{87729d7f90bc92967a31120415427ec1}
+      \strng{authornamehash}{87729d7f90bc92967a31120415427ec1}
+      \strng{authorfullhash}{87729d7f90bc92967a31120415427ec1}
+      \strng{authorfullhashraw}{87729d7f90bc92967a31120415427ec1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Data Mining: um guia prático}
+      \field{year}{2005}
+    \endentry
+    \entry{liu2008}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=231b376c1eeea575643f44deb86338c4}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Fei\bibnamedelima Tony},
+           giveni={F\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=9bc17f24d02724c02d418a27dfea50bb}{%
+           family={Ting},
+           familyi={T\bibinitperiod},
+           given={Kai\bibnamedelima Ming},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=6b1a37e820a730061851a81dcca2d154}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Zhi-Hua},
+           giveni={Z\bibinithyphendelim H\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Pisa}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{fullhash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{fullhashraw}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{bibnamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorbibnamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authornamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorfullhash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorfullhashraw}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 8th IEEE International Conference on Data Mining}
+      \field{title}{Isolation Forest}
+      \field{year}{2008}
+    \endentry
+    \entry{nigrini2012}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=477c5ce37dd6f73524a79b5bf3b8977a}{%
+           family={Nigrini},
+           familyi={N\bibinitperiod},
+           given={Mark\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New Jersey}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{fullhash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{fullhashraw}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{bibnamehash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{authorbibnamehash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{authornamehash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{authorfullhash}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \strng{authorfullhashraw}{477c5ce37dd6f73524a79b5bf3b8977a}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Benford's Law: Applications for Forensic Accounting, Auditing, and Fraud Detection}
+      \field{year}{2012}
+    \endentry
+    \entry{nunes2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=f590f587c3d3c74d434322a5febc45e3}{%
+           family={Nunes},
+           familyi={N\bibinitperiod},
+           given={Breno\bibnamedelima Oliveira},
+           giveni={B\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{fullhash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{fullhashraw}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{bibnamehash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{authorbibnamehash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{authornamehash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{authorfullhash}{b40c7c2367e1564b3391a6e413dcd387}
+      \strng{authorfullhashraw}{b40c7c2367e1564b3391a6e413dcd387}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Anomaly Detection in Brazilian Federal Government Purchase Cards Through Unsupervised Learning Techniques}
+      \field{volume}{9}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 15}
+      \range{pages}{15}
+    \endentry
+    \entry{pereira2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=0ce5123da3d23525406f8c5c80c1ec16}{%
+           family={Pereira},
+           familyi={P\bibinitperiod},
+           given={João\bibnamedelimb Paulo\bibnamedelima Teodoro},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Goiânia}%
+      }
+      \strng{namehash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{fullhash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{fullhashraw}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{bibnamehash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{authorbibnamehash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{authornamehash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{authorfullhash}{0ce5123da3d23525406f8c5c80c1ec16}
+      \strng{authorfullhashraw}{0ce5123da3d23525406f8c5c80c1ec16}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Trabalho de Conclusão de Curso -- PUC Goiás}
+      \field{title}{Ciência de Dados Aplicada na Detecção de Fraude em Demonstrações Financeiras}
+      \field{year}{2025}
+    \endentry
+  \enddatalist
+  \missing{NBR14724:2011}
+  \missing{NBR6028:2003}
+  \missing{confinter2019}
+  \missing{confnac2019}
+  \missing{rev2019}
+  \missing{site2019}
+  \missing{tese2019}
+\endrefsection
+\endinput
+
